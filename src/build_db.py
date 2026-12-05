@@ -24,8 +24,10 @@ questions = pd.read_csv(PROCESSED / "questions_clean.csv")
 print(f"Loaded {len(chapters)} chapters and {len(questions)} questions")
 
 # 3. Start fresh: delete an old database file if one exists.
-if DB_PATH.exists():
-    DB_PATH.unlink()
+#    (also remove the "-journal" helper file SQLite leaves if a write was interrupted)
+for f in (DB_PATH, DB_PATH.with_name(DB_PATH.name + "-journal")):
+    if f.exists():
+        f.unlink()
 
 # 4. Connect (this creates the file) and create the tables with SQL.
 #    PRIMARY KEY = each value is unique. FOREIGN KEY = questions.chapter_id
