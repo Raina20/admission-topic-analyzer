@@ -84,7 +84,7 @@ bars = base.mark_bar(cornerRadiusEnd=4, height=16).encode(
     color=alt.Color("subject:N", scale=color_scale, title="Subject"),
     tooltip=[alt.Tooltip(f"{name_col}:N", title="Chapter"), "subject",
              "questions", alt.Tooltip("years_asked:Q", title="Exams asked in")])
-labels = base.mark_text(align="left", dx=4).encode(text="questions:Q")
+labels = base.mark_text(align="left", dx=4, color="#9a9a9a").encode(text="questions:Q")
 st.altair_chart((bars + labels).properties(height=top_n * 26), width="stretch")
 
 # ---------- 5. Heatmap: chapter x year ----------
