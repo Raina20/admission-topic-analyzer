@@ -90,8 +90,12 @@ st.altair_chart((bars + labels).properties(height=top_n * 26), width="stretch")
 # ---------- 5. Heatmap: chapter x year ----------
 st.subheader("How consistent is each chapter, year by year?")
 st.caption("Darker = more questions in that exam. A row with no blanks means the chapter is asked every year.")
-heat = (f[f["chapter_id"].isin(top["chapter_id"])]
-        .groupby([name_col, "year"]).size().reset_index(name="questions"))
+# crosstab fills missing (chapter, year) pairs with 0, so empty cells show as "0", not as gaps
+sel_years = [y for y in all_years if y in years]
+heat = (pd.crosstab(f[f["chapter_id"].isin(top["chapter_id"])][name_col],
+                    f[f["chapter_id"].isin(top["chapter_id"])]["year"])
+          .reindex(columns=sel_years, fill_value=0)
+          .reset_index().melt(id_vars=name_col, var_name="year", value_name="questions"))
 heatmap = (alt.Chart(heat)
            .mark_rect(stroke="white", strokeWidth=2)
            .encode(x=alt.X("year:N", title=None, sort=all_years),
