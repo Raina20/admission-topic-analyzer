@@ -1,0 +1,67 @@
+chapter_id,subject,paper,chapter_bn,chapter_en
+PHY1-01,Physics,1st paper,ভৌতজগৎ ও পরিমাপ,Physical world and measurement
+PHY1-02,Physics,1st paper,ভেক্টর,Vector
+PHY1-03,Physics,1st paper,গতিবিদ্যা,Dynamics (motion)
+PHY1-04,Physics,1st paper,নিউটনিয়ান বলবিদ্যা,Newtonian mechanics
+PHY1-05,Physics,1st paper,"কাজ, শক্তি ও ক্ষমতা","Work, energy and power"
+PHY1-06,Physics,1st paper,মহাকর্ষ ও অভিকর্ষ,Gravitation and gravity
+PHY1-07,Physics,1st paper,পদার্থের গাঠনিক ধর্ম,Structural properties of matter
+PHY1-08,Physics,1st paper,পর্যাবৃত্ত গতি,Periodic motion
+PHY1-09,Physics,1st paper,তরঙ্গ,Waves
+PHY1-10,Physics,1st paper,আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব,Ideal gas and kinetic theory
+PHY2-01,Physics,2nd paper,তাপগতিবিদ্যা,Thermodynamics
+PHY2-02,Physics,2nd paper,স্থির তড়িৎ,Static electricity
+PHY2-03,Physics,2nd paper,চল তড়িৎ,Current electricity
+PHY2-04,Physics,2nd paper,তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব,Magnetic effects of current and magnetism
+PHY2-05,Physics,2nd paper,তাড়িতচৌম্বক আবেশ ও পরিবর্তী প্রবাহ,Electromagnetic induction and AC
+PHY2-06,Physics,2nd paper,জ্যামিতিক আলোকবিজ্ঞান,Geometrical optics
+PHY2-07,Physics,2nd paper,ভৌত আলোকবিজ্ঞান,Physical optics
+PHY2-08,Physics,2nd paper,আধুনিক পদার্থবিজ্ঞানের সূচনা,Introduction to modern physics
+PHY2-09,Physics,2nd paper,পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান,Atomic models and nuclear physics
+PHY2-10,Physics,2nd paper,সেমিকন্ডাক্টর ও ইলেকট্রনিক্স,Semiconductors and electronics
+PHY2-11,Physics,2nd paper,জ্যোতির্বিজ্ঞান,Astronomy
+CHE1-01,Chemistry,1st paper,ল্যাবরেটরির নিরাপদ ব্যবহার,Safe use of the laboratory
+CHE1-02,Chemistry,1st paper,গুণগত রসায়ন,Qualitative chemistry
+CHE1-03,Chemistry,1st paper,মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন,Periodic properties and chemical bonding
+CHE1-04,Chemistry,1st paper,রাসায়নিক পরিবর্তন,Chemical changes
+CHE1-05,Chemistry,1st paper,কর্মমুখী রসায়ন,Applied (vocational) chemistry
+CHE2-01,Chemistry,2nd paper,পরিবেশ রসায়ন,Environmental chemistry
+CHE2-02,Chemistry,2nd paper,জৈব রসায়ন,Organic chemistry
+CHE2-03,Chemistry,2nd paper,পরিমাণগত রসায়ন,Quantitative (stoichiometric) chemistry
+CHE2-04,Chemistry,2nd paper,তড়িৎ রসায়ন,Electrochemistry
+CHE2-05,Chemistry,2nd paper,অর্থনৈতিক রসায়ন,Economic chemistry
+BIO1-01,Biology,1st paper (Botany),কোষ ও এর গঠন,Cell and its structure
+BIO1-02,Biology,1st paper (Botany),কোষ বিভাজন,Cell division
+BIO1-03,Biology,1st paper (Botany),কোষ রসায়ন,Cell chemistry
+BIO1-04,Biology,1st paper (Botany),অণুজীব,Microorganisms
+BIO1-05,Biology,1st paper (Botany),শৈবাল ও ছত্রাক,Algae and fungi
+BIO1-06,Biology,1st paper (Botany),ব্রায়োফাইটা ও টেরিডোফাইটা,Bryophyta and Pteridophyta
+BIO1-07,Biology,1st paper (Botany),নগ্নবীজী ও আবৃতবীজী উদ্ভিদ,Gymnosperms and angiosperms
+BIO1-08,Biology,1st paper (Botany),টিস্যু ও টিস্যুতন্ত্র,Tissues and tissue systems
+BIO1-09,Biology,1st paper (Botany),উদ্ভিদ শারীরতত্ত্ব,Plant physiology
+BIO1-10,Biology,1st paper (Botany),উদ্ভিদ প্রজনন,Plant reproduction
+BIO1-11,Biology,1st paper (Botany),জীবপ্রযুক্তি,Biotechnology
+BIO1-12,Biology,1st paper (Botany),"জীবের পরিবেশ, বিস্তার ও সংরক্ষণ","Environment, distribution and conservation"
+BIO2-01,Biology,2nd paper (Zoology),প্রাণীর বিভিন্নতা ও শ্রেণিবিন্যাস,Animal diversity and classification
+BIO2-02,Biology,2nd paper (Zoology),প্রাণীর পরিচিতি,"Introduction to animals (Hydra, grasshopper, rui fish)"
+BIO2-03,Biology,2nd paper (Zoology),পরিপাক ও শোষণ,Digestion and absorption
+BIO2-04,Biology,2nd paper (Zoology),রক্ত ও সঞ্চালন,Blood and circulation
+BIO2-05,Biology,2nd paper (Zoology),শ্বসন ও শ্বাসক্রিয়া,Respiration and breathing
+BIO2-06,Biology,2nd paper (Zoology),বর্জ্য ও নিষ্কাশন,Waste and excretion
+BIO2-07,Biology,2nd paper (Zoology),চলন ও অঙ্গচালনা,Locomotion and movement
+BIO2-08,Biology,2nd paper (Zoology),সমন্বয় ও নিয়ন্ত্রণ,Coordination and control
+BIO2-09,Biology,2nd paper (Zoology),মানব জীবনের ধারাবাহিকতা,Continuity of human life
+BIO2-10,Biology,2nd paper (Zoology),মানবদেহের প্রতিরক্ষা,Body defence (immunity)
+BIO2-11,Biology,2nd paper (Zoology),জিনতত্ত্ব ও বিবর্তন,Genetics and evolution
+BIO2-12,Biology,2nd paper (Zoology),প্রাণীর আচরণ,Animal behaviour
+ENG-01,English,,শব্দভান্ডার,"Vocabulary (meaning, synonym, antonym)"
+ENG-02,English,,ব্যাকরণ,"Grammar (parts of speech, tense, agreement)"
+ENG-03,English,,বাক্য গঠন ও রূপান্তর,Sentence structure and transformation
+ENG-04,English,,শূন্যস্থান ও প্রিপোজিশন,Gap filling and prepositions
+ENG-05,English,,অনুবাদ,Translation
+ENG-06,English,,বাক্য শুদ্ধিকরণ,Sentence correction
+GK-01,GK,,বাংলাদেশ বিষয়াবলি,Bangladesh affairs
+GK-02,GK,,মুক্তিযুদ্ধ ও ইতিহাস,Liberation War and history
+GK-03,GK,,আন্তর্জাতিক বিষয়াবলি,International affairs
+GK-04,GK,,স্বাস্থ্য ও বিজ্ঞান,Health and general science
+GK-05,GK,,মূল্যবোধ ও আচরণ,Values and behaviour
