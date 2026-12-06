@@ -18,7 +18,7 @@ I collected the questions from six past exams, mapped each one to its chapter in
 ---
 
 ## Why this project
-Every year a huge number of students prepare for the MBBS admission test with a long syllabus and little time. Coaching centres share "important chapters" lists, but those lists rarely show the data behind them. This project answers the question with real numbers from past papers.
+Every year a huge number of students prepare for the MBBS admission test with a long syllabus and little time. Coaching centres share "important chapters" lists, but those lists rarely show the data behind them, and they don't help a student decide what to study next. This project first answers the question with real numbers from past papers, and then turns those numbers into a study planner. Students get a chapter order based on how often each chapter was asked, and they can change that order to fit their own plan. As they finish chapters, they can see what share of past exam questions came from the chapters they have already studied, and they can make a week-by-week plan for the days they have left. This way, students can clearly track their progress and feel more confident about their preparation.
 
 ## Key findings
 - **A few chapters carry most of the marks.** Just 14 science chapters cover half of all past science questions, and 31 cover 80%.
