@@ -1,11 +1,19 @@
-# 📊 MBBS Admission Topic Analyzer
+# 🩺 MBBS Admission Study Planner
 
 **Which HSC chapters come up most in Bangladesh's medical (MBBS) admission test?**
-I collected the questions from six past exams, mapped each one to its chapter in the HSC syllabus, and built an interactive app that shows students where to focus.
+I collected the questions from six past exams, mapped each one to its chapter in the HSC syllabus, and built an interactive study planner that tells students what to study next.
 
 🔗 **Live app:** https://mbbs-topic-analyzer.streamlit.app/
 
 ![App screenshot](images/app_screenshot.png)
+
+## What the app does
+- **📋 My study queue:** chapters are listed best-first (by how many past questions they gave), but students can **move chapters up or down, skip one for later, pin any chapter to the top**, and mark chapters done. Each item shows how much it adds to their coverage.
+- **📊 Live progress panel:** "You've covered 42% of past questions", with progress per subject and how many always-asked chapters are left.
+- **🎯 Goal planner:** pick a target (say 70%) and the days left; get a week-by-week plan that follows the student's own queue order, and download it.
+- **📚 All chapters:** tick many chapters at once, grouped by subject.
+- **📊 Explore the data:** the most-asked chapters and a chapter-by-year heatmap.
+- Bangla chapter names, and progress is saved in the page link so students can bookmark it.
 
 ---
 
@@ -13,9 +21,10 @@ I collected the questions from six past exams, mapped each one to its chapter in
 Every year a huge number of students prepare for the MBBS admission test with a long syllabus and little time. Coaching centres share "important chapters" lists, but those lists rarely show the data behind them. This project answers the question with real numbers from past papers.
 
 ## Key findings
+- **A few chapters carry most of the marks.** Just 14 science chapters cover half of all past science questions, and 31 cover 80%.
 - **A small core comes up every year.** 12 chapters were asked in all 6 exams, including Blood and circulation, Respiration, Thermodynamics, Environmental chemistry and Liberation War history. A student short on time should start with these.
 - **Chemistry is predictable, Biology isn't.** Environmental chemistry alone gives about 1 in 5 Chemistry questions. In Biology no single chapter gives more than 9%, so the whole book matters.
-- **No chapter is safe to skip.** Every one of the 66 science chapters in the syllabus was asked at least once.
+- **No chapter is safe to skip.** Every one of the 55 HSC science chapters in the syllabus was asked at least once.
 - **Organic chemistry may be growing.** It went from about 5% of Chemistry questions in 2018–2020 to about 24% in recent exams. With only around 25 Chemistry questions a year, this is a trend to watch, not a proven fact.
 - **The exam format changed in 2025-26.** Physics dropped from 20 to 15 questions and general knowledge rose from 10 to 15.
 
@@ -30,7 +39,7 @@ Every year a huge number of students prepare for the MBBS admission test with a 
 Past question papers (scanned PDFs)
         │  OCR (Tesseract, Bangla + English)
         ▼
-600 questions ──► subject + HSC chapter tags (66 chapters, NCTB syllabus)
+600 questions ──► subject + HSC chapter tags (55 HSC science chapters + 11 English/GK topics)
         │  pandas cleaning              notebooks/01_cleaning.ipynb
         ▼
 SQLite database (chapters + questions)  src/build_db.py
