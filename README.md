@@ -53,7 +53,7 @@ Python · pandas · SQL (SQLite) · matplotlib · Altair · Streamlit · Tessera
 
 ## Project structure
 ```
-admission-topic-analyzer/
+medical-admission-study-planner/
 ├── app.py                     # Streamlit web app
 ├── src/build_db.py            # builds data/topics.db from the clean CSVs
 ├── notebooks/
@@ -68,8 +68,8 @@ admission-topic-analyzer/
 
 ## Run it yourself
 ```bash
-git clone https://github.com/Raina20/admission-topic-analyzer.git
-cd admission-topic-analyzer
+git clone https://github.com/Raina20/medical-admission-study-planner.git
+cd medical-admission-study-planner
 python -m venv .venv
 .venv\Scripts\activate          # on Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt

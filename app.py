@@ -220,7 +220,7 @@ with tab_queue:
             r = INFO.loc[cid]
             running += SHARE[cid]
             with st.container(border=True):
-                cols = st.columns([0.45, 5, 1.4, 0.55, 0.55, 0.55, 0.9], vertical_alignment="center")
+                cols = st.columns([0.35, 4.2, 1.2], vertical_alignment="center")
                 cols[0].markdown(f'<div class="rank">{rank}</div>', unsafe_allow_html=True)
                 hot = '<span class="badge">🔥 every year</span>' if r["years_asked"] == N_EXAMS else ""
                 cols[1].markdown(
@@ -230,14 +230,16 @@ with tab_queue:
                 cols[2].markdown(f'<div class="gain">+{SHARE[cid]:.1f}%</div>'
                                  f'<span style="font-size:.75rem;color:#666">→ {running:.0f}% total</span>',
                                  unsafe_allow_html=True)
-                cols[3].button("⬆️", key=f"up_{cid}", on_click=move, args=(cid, -1, visible),
-                               disabled=rank == 1, help="Move up")
-                cols[4].button("⬇️", key=f"dn_{cid}", on_click=move, args=(cid, 1, visible),
-                               disabled=rank == len(visible), help="Move down")
-                cols[5].button("⏭️", key=f"skip_{cid}", on_click=to_end, args=(cid,),
-                               help="Skip for now (move to the end)")
-                cols[6].button("✔ Done", key=f"done_{cid}", on_click=mark_done, args=(cid,),
-                               type="primary", width="stretch")
+                # A horizontal row of buttons under the chapter, so it fits on phones too
+                with st.container(horizontal=True, horizontal_alignment="right", gap="small"):
+                    st.button("", icon=":material/arrow_upward:", key=f"up_{cid}", on_click=move,
+                              args=(cid, -1, visible), disabled=rank == 1, help="Move up")
+                    st.button("", icon=":material/arrow_downward:", key=f"dn_{cid}", on_click=move,
+                              args=(cid, 1, visible), disabled=rank == len(visible), help="Move down")
+                    st.button("", icon=":material/skip_next:", key=f"skip_{cid}", on_click=to_end,
+                              args=(cid,), help="Skip for now (move to the end)")
+                    st.button("Done", icon=":material/check:", key=f"done_{cid}", on_click=mark_done,
+                              args=(cid,), type="primary")
 
     if done:
         with st.expander(f"✅ Finished chapters ({len(done)})"):
