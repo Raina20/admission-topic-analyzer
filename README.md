@@ -3,7 +3,7 @@
 **Which HSC chapters come up most in Bangladesh's medical (MBBS) admission test?**
 I collected the questions from six past exams, mapped each one to its chapter in the HSC syllabus, and built an interactive study planner that tells students what to study next.
 
-🔗 **Live app:** https://mbbs-topic-analyzer.streamlit.app/
+🔗 **Live app:** https://mbbs-study-planner.streamlit.app/
 
 ![App screenshot](images/app_screenshot.png)
 
